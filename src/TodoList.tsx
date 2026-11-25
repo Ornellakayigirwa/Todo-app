@@ -1,5 +1,5 @@
 import { useState} from 'react'
-import { CirclePlus } from 'lucide-react'
+import { CirclePlus, Trash } from 'lucide-react'
 
 export default function TodoList(){
     const [task, setTask] = useState<string[]>([])
@@ -27,14 +27,17 @@ export default function TodoList(){
                 </button>
             </div>
             
-            <ul>
+            <ul className="w-full max-w-md">
                {task.map((t,index)=>{
                 return(
-                   <li key={index}>
-                    <label>
+                   <div className="flex w-full items-center justify-between border-b-2  border-gray-200 py-2 ">
+                        <li key={index}>
+                    <label className='flex items-center gap-2'>
                         <input type="checkbox"/> <span>{t}</span>
                     </label>
                 </li> 
+                <button className="rounded-full bg-gray-100 p-1 text-red-800/25"><Trash size={16} /></button>
+                   </div>
                 ) 
                })} 
             </ul>
