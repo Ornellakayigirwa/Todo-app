@@ -7,9 +7,11 @@ export default function TodoList(){
 
     function inputTask(event: React.ChangeEvent<HTMLInputElement>){
         setNewTask(event.target.value)
+        
     }
     function addTask(){
         setTask([...task, newTask])
+        
     }
 
     return(
@@ -26,7 +28,15 @@ export default function TodoList(){
             </div>
             
             <ul>
-
+               {task.map((t,index)=>{
+                return(
+                   <li key={index}>
+                    <label>
+                        <input type="checkbox"/> <span>{t}</span>
+                    </label>
+                </li> 
+                ) 
+               })} 
             </ul>
             
             
