@@ -10,6 +10,7 @@ export default function TodoList(){
     }
     function addTask(){
         setTask([...task, newTask])
+        setNewTask("")
     }
 
     return(
