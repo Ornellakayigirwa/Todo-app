@@ -14,6 +14,11 @@ export default function TodoList(){
         
     }
 
+    function deleteTask(index: number){
+        const updatedTask = task.filter((list, i)=> i !== index)
+        setTask(updatedTask)
+    }
+
     return(
         <div className="flex flex-col items-center gap-10 m-20">
             <h1 className='text-4xl text-gray-300'>Todos</h1>
@@ -36,7 +41,7 @@ export default function TodoList(){
                         <input type="checkbox"/> <span>{t}</span>
                     </label>
                 </li> 
-                <button className="rounded-full bg-gray-100 p-1 text-red-800/25"><Trash size={16} /></button>
+                <button onClick={()=>deleteTask(index)} className="rounded-full bg-gray-100 p-1 text-red-800/25"><Trash size={16} /></button>
                    </div>
                 ) 
                })} 
