@@ -2,14 +2,14 @@ import { useState} from 'react'
 import { CirclePlus } from 'lucide-react'
 
 export default function TodoList(){
-    const [task, setTask] = useState([])
+    const [task, setTask] = useState<string[]>([])
     const [newTask, setNewTask] = useState("")
 
     function inputTask(event: React.ChangeEvent<HTMLInputElement>){
         setNewTask(event.target.value)
     }
     function addTask(){
-
+        setTask([...task, newTask])
     }
 
     return(
