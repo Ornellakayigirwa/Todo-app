@@ -18,7 +18,7 @@ export default function TodoList(){
         const updatedTask = task.filter((list, i)=> i !== index)
         setTask(updatedTask)
     }
-
+     
     return(
         <div className="flex flex-col items-center gap-10 m-20">
             <h1 className='text-4xl text-gray-300'>Todos</h1>
@@ -32,7 +32,7 @@ export default function TodoList(){
                 </button>
             </div>
             
-            <ul className="w-full max-w-md">
+            <ul className="w-full max-w-md text-base">
                {task.map((t,index)=>{
                 return(
                    <div className="flex w-full items-center justify-between border-b-2  border-gray-200 py-2 ">
