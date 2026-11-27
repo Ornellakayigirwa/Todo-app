@@ -32,7 +32,7 @@ export default function TodoList(){
                 </button>
             </div>
             
-            <ul className="w-full max-w-md text-base">
+            <ul className="w-full max-w-md text-2xl ">
                {task.map((t,index)=>{
                 return(
                    <div className="flex w-full items-center justify-between border-b-2  border-gray-200 py-2 ">
@@ -41,7 +41,7 @@ export default function TodoList(){
                         <input type="checkbox"/> <span>{t}</span>
                     </label>
                 </li> 
-                <button onClick={()=>deleteTask(index)} className="rounded-full bg-gray-100 p-1 text-red-800/25"><Trash size={16} /></button>
+                <button onClick={()=>deleteTask(index)} className="rounded-full bg-gray-300 p-1 text-red-400"><Trash size={16} /></button>
                    </div>
                 ) 
                })} 
