@@ -15,7 +15,7 @@ export default function TodoList(){
     }
 
     function deleteTask(index: number){
-        const updatedTask = task.filter((list, i)=> i !== index)
+        const updatedTask = task.filter((_, i)=> i !== index)
         setTask(updatedTask)
     }
 
