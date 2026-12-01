@@ -10,8 +10,12 @@ export default function TodoList(){
         
     }
     function addTask(){
-        setTask([...task, newTask])
-        setNewTask("")
+        
+        if(newTask.trim() === ""){
+            setTask([...task, newTask])
+            setNewTask("")
+
+        }
     }
 
     function deleteTask(index: number){
