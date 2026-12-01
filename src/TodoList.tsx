@@ -9,8 +9,12 @@ export default function TodoList(){
         setNewTask(event.target.value)
     }
     function addTask(){
-        setTask([...task, newTask])
-        setNewTask("")
+        
+        if(newTask.trim() === ""){
+            setTask([...task, newTask])
+            setNewTask("")
+
+        }
     }
 
     return(
